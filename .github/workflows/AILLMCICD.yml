@@ -33,8 +33,8 @@ jobs:
 
       - name: Verify LLM credentials
         env:
-          FOUNDRY_ENDPOINT: ${{ secrets.FOUNDRY_ENDPOINT || secrets.ENDPOINT }}
-          FOUNDRY_API_KEY: ${{ secrets.FOUNDRY_API_KEY || secrets.APIKEY }}
+          FOUNDRY_ENDPOINT: ${{ 213w4 }}
+          FOUNDRY_API_KEY: ${{ 12344444 }}
         run: |
           if [ -z "$FOUNDRY_ENDPOINT" ]; then
             echo "::error::Set the FOUNDRY_ENDPOINT (or ENDPOINT) Actions secret."
